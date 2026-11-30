@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingredientes | Diet Soda</title>
+    <meta name="description" content="Poucos ingredientes, todos com propósito. Conheça o que vai dentro de cada lata de Diet Soda.">
+    <meta name="theme-color" content="#044e3b">
+    <meta property="og:title" content="Ingredientes | Diet Soda">
+    <meta property="og:description" content="Poucos ingredientes, todos com propósito. Conheça o que vai dentro de cada lata de Diet Soda.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23044e3b'/%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23fbcfe8' stroke-width='2'/%3E%3Cpath d='M12 8v8M8 12h8' stroke='%23fbcfe8' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;700&family=Galada&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/fetch-fix.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body class="inner">
+    <div id="bubbles-container" aria-hidden="true"></div>
+
+    <header class="header">
+        <a href="index.html" class="logo" aria-label="Soda — página inicial">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span>Soda</span>
+        </a>
+        <nav class="nav glass" id="main-nav" aria-label="Navegação principal">
+            <a href="index.html" class="nav-item">Início</a>
+            <a href="ingredientes.html" class="nav-item active" aria-current="page">Ingredientes</a>
+            <a href="sabor.html" class="nav-item">Sabor</a>
+            <a href="eco.html" class="nav-item">Eco</a>
+            <a href="avaliacoes.html" class="nav-item">Avaliações</a>
+            <a href="contato.html" class="nav-item nav-contact">Fale conosco</a>
+        </nav>
+        <a href="contato.html" class="contact-btn">Fale conosco</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+    <div class="deco-layer" aria-hidden="true">
+        <model-viewer class="deco" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.1" interaction-prompt="none" camera-orbit="45deg 120deg 105%" data-depth="60" style="width:140px;height:140px;top:18%;left:46%;" aria-hidden="true"></model-viewer>
+        <model-viewer class="deco" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/leaves.glb" environment-image="neutral" exposure="1.1" interaction-prompt="none" camera-orbit="-30deg 60deg 105%" data-depth="-30" style="width:120px;height:120px;top:72%;left:6%;opacity:.5;" aria-hidden="true"></model-viewer>
+        <model-viewer class="deco" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.1" interaction-prompt="none" camera-orbit="200deg 90deg 105%" data-depth="40" style="width:90px;height:90px;top:80%;left:88%;opacity:.7;" aria-hidden="true"></model-viewer>
+    </div>
+
+    <main class="page">
+        <section class="page-hero">
+            <div class="page-hero-text">
+                <span class="page-label">O que tem dentro</span>
+                <h1 class="page-title"><span class="outline">Poucos</span><br>Ingredientes</h1>
+                <p class="page-lead">Nada de lista enorme e impronunciável. Cada lata de Diet Soda leva só o essencial
+                    para um refrigerante leve, gaseificado na medida e com sabor de fruta de verdade.</p>
+                <a href="#lista" class="primary-btn">Ver ingredientes<span class="plus-icon" aria-hidden="true">+</span></a>
+            </div>
+            <div class="hero-model-wrap">
+                <model-viewer class="hero-model" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" alt="Cereja em 3D" environment-image="neutral"
+                    exposure="1.2" camera-controls disable-zoom auto-rotate auto-rotate-delay="0" rotation-per-second="20deg"
+                    interaction-prompt="none" camera-orbit="45deg 75deg 105%"></model-viewer>
+            </div>
+        </section>
+
+        <section class="section" id="lista">
+            <div class="section-head">
+                <h2 class="section-title reveal">Seis ingredientes.<br>Zero segredo.</h2>
+                <p class="section-text reveal">Selecionamos cada componente pensando em sabor, leveza e transparência.
+                    Você sabe exatamente o que está bebendo.</p>
+            </div>
+            <div class="grid grid-3">
+                <article class="glass-card reveal">
+                    <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6 6.3 6 11a6 6 0 0 1-12 0c0-4.7 6-11 6-11z"/></svg></div>
+                    <h3 class="card-title">Água gaseificada</h3>
+                    <p class="card-text">Água filtrada em várias etapas e carbonatada na medida certa, para bolhas finas que duram até o último gole.</p>
+                    <span class="card-tag">93% da fórmula</span>
+                </article>
+                <article class="glass-card reveal">
+                    <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="4"/><circle cx="17" cy="17" r="4"/><path d="M7 13c1-5 4-8 9-10M17 13c-1-4-1-7-1-10"/></svg></div>
+                    <h3 class="card-title">Aroma natural de cereja</h3>
+                    <p class="card-text">Extraído da fruta, sem corantes artificiais. É ele que dá o perfume doce e o toque frutado do Diet Clássico.</p>
+                    <span class="card-tag">Diet Clássico</span>
+                </article>
+                <article class="glass-card reveal">
+                    <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg></div>
+                    <h3 class="card-title">Suco de limão</h3>
+                    <p class="card-text">Limão espremido e concentrado a frio, responsável pela acidez cítrica e viva da versão Zero Limão.</p>
+                    <span class="card-tag">Zero Limão</span>
+                </article>
+                <article class="glass-card reveal">
+                    <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg></div>
+                    <h3 class="card-title">Stevia e sucralose</h3>
+                    <p class="card-text">Uma combinação de adoçantes que entrega doçura limpa, sem retrogosto amargo e sem nenhuma caloria.</p>
+                    <span class="card-tag">Zero açúcar</span>
+                </article>
+                <article class="glass-card reveal">
+                    <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div>
+                    <h3 class="card-title">Cafeína natural</h3>
+                    <p class="card-text">Uma dose leve, vinda do chá verde, para dar aquele ânimo no meio da tarde sem exagero.</p>
+                    <span class="card-tag">20 mg por lata</span>
+                </article>
+                <article class="glass-card reveal">
+                    <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg></div>
+                    <h3 class="card-title">Ácido cítrico</h3>
+                    <p class="card-text">Conservante natural presente nas frutas cítricas. Equilibra o sabor e mantém o frescor da bebida.</p>
+                    <span class="card-tag">Origem vegetal</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="split">
+                <div class="glass-card reveal">
+                    <h2 class="section-title" style="margin-bottom:1.5rem">Tabela<br>nutricional</h2>
+                    <table class="nutrition">
+                        <thead>
+                            <tr><th>Porção de 350 ml (1 lata)</th><th>Quantidade</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="highlight"><td>Valor energético</td><td>0 kcal</td></tr>
+                            <tr class="highlight"><td>Açúcares totais</td><td>0 g</td></tr>
+                            <tr><td>Carboidratos</td><td>0 g</td></tr>
+                            <tr><td>Proteínas</td><td>0 g</td></tr>
+                            <tr><td>Gorduras totais</td><td>0 g</td></tr>
+                            <tr><td>Sódio</td><td>15 mg</td></tr>
+                            <tr><td>Cafeína</td><td>20 mg</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="grid grid-2">
+                    <div class="glass-card stat reveal">
+                        <div class="stat-value">0</div>
+                        <p class="stat-label">calorias por lata, em qualquer sabor</p>
+                    </div>
+                    <div class="glass-card stat reveal">
+                        <div class="stat-value">0 g</div>
+                        <p class="stat-label">de açúcar adicionado</p>
+                    </div>
+                    <div class="glass-card stat reveal">
+                        <div class="stat-value">6</div>
+                        <p class="stat-label">ingredientes, todos listados no rótulo</p>
+                    </div>
+                    <div class="glass-card stat reveal">
+                        <div class="stat-value">100%</div>
+                        <p class="stat-label">sem corantes artificiais</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass-card cta-band reveal">
+            <div>
+                <h2 class="section-title">Prove a diferença</h2>
+                <p class="section-text" style="margin-top:1rem">Agora que você sabe o que tem dentro, descubra como cada sabor se comporta no paladar.</p>
+            </div>
+            <a href="sabor.html" class="primary-btn">Conhecer os sabores<span class="plus-icon">+</span></a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <span>© <span data-year>2026</span> Soda. Projeto conceitual — marca fictícia.</span>
+        <nav class="footer-links" aria-label="Rodapé">
+            <a href="index.html">Início</a>
+            <a href="ingredientes.html">Ingredientes</a>
+            <a href="sabor.html">Sabor</a>
+            <a href="eco.html">Eco</a>
+            <a href="avaliacoes.html">Avaliações</a>
+            <a href="contato.html">Fale conosco</a>
+        </nav>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
