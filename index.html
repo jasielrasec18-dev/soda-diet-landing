@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet Soda | Refrescância pura, zero açúcar</title>
+    <meta name="description" content="Sinta o sabor leve e refrescante da Diet Soda. Zero açúcar, zero culpa.">
+    <meta name="theme-color" content="#044e3b">
+    <meta property="og:title" content="Diet Soda | Refrescância pura, zero açúcar">
+    <meta property="og:description" content="Sinta o sabor leve e refrescante da Diet Soda. Zero açúcar, zero culpa.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23044e3b'/%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23fbcfe8' stroke-width='2'/%3E%3Cpath d='M12 8v8M8 12h8' stroke='%23fbcfe8' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;700&family=Galada&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/fetch-fix.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body class="home">
+    <div id="bubbles-container" aria-hidden="true"></div>
+
+    <header class="header">
+        <a href="index.html" class="logo" aria-label="Soda — página inicial">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span>Soda</span>
+        </a>
+        <nav class="nav glass" id="main-nav" aria-label="Navegação principal">
+            <a href="index.html" class="nav-item active" aria-current="page">Início</a>
+            <a href="ingredientes.html" class="nav-item">Ingredientes</a>
+            <a href="sabor.html" class="nav-item">Sabor</a>
+            <a href="eco.html" class="nav-item">Eco</a>
+            <a href="avaliacoes.html" class="nav-item">Avaliações</a>
+            <a href="contato.html" class="nav-item nav-contact">Fale conosco</a>
+        </nav>
+        <a href="contato.html" class="contact-btn">Fale conosco</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <div class="leaves-container" aria-hidden="true">
+                <model-viewer class="leaf l1" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/leaves.glb" environment-image="neutral" exposure="1.0" interaction-prompt="none" camera-orbit="45deg 75deg 105%" aria-hidden="true"></model-viewer>
+                <model-viewer class="leaf l2" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/leaves.glb" environment-image="neutral" exposure="1.0" interaction-prompt="none" camera-orbit="-30deg 60deg 105%" aria-hidden="true"></model-viewer>
+                <model-viewer class="leaf l3" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/leaves.glb" environment-image="neutral" exposure="1.0" interaction-prompt="none" camera-orbit="120deg 85deg 105%" aria-hidden="true"></model-viewer>
+                <model-viewer class="leaf l4" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/leaves.glb" environment-image="neutral" exposure="1.0" interaction-prompt="none" camera-orbit="10deg 45deg 105%" aria-hidden="true"></model-viewer>
+            </div>
+
+            <div class="hero-left">
+                <h1 class="main-title">
+                    <span class="outline">Puro</span><br>
+                    Zero
+                </h1>
+                <p class="description">
+                    Descubra o sabor marcante do zero açúcar. <br>
+                    Refrescância reinventada em cada bolha — <br>
+                    tudo em uma lata elegante.
+                </p>
+                <div class="cta-group">
+                    <a href="sabor.html" class="primary-btn">
+                        Comprar agora
+                        <span class="plus-icon" aria-hidden="true">+</span>
+                    </a>
+                </div>
+                <div class="award-badge">
+                    <div class="award-icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 15L15 18L19 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="award-text">
+                        <span class="award-title">PRÊMIO DE DESIGN</span>
+                        <span class="award-subtitle">BEBIDA PREMIUM 2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="berries-container-bg" aria-hidden="true">
+                <model-viewer class="berry b7" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.0" interaction-prompt="none" camera-orbit="-20deg 110deg 105%" aria-hidden="true"></model-viewer>
+                <model-viewer class="berry b8" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.0" interaction-prompt="none" camera-orbit="160deg 45deg 105%" aria-hidden="true"></model-viewer>
+                <model-viewer class="berry b9" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.0" interaction-prompt="none" camera-orbit="45deg 20deg 105%" aria-hidden="true"></model-viewer>
+            </div>
+
+            <div class="hero-center">
+                <model-viewer id="product-model" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/deit_soda2.glb" alt="Lata de Diet Soda em 3D" camera-controls
+                    disable-zoom shadow-intensity="0" environment-image="neutral" exposure="1.5"
+                    interaction-prompt="none" camera-orbit="0deg 90deg 380%" field-of-view="30deg"
+                    class="main-product-3d">
+                </model-viewer>
+            </div>
+
+            <div class="berries-container" aria-hidden="true">
+                <model-viewer class="berry b1" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.2" interaction-prompt="none" camera-orbit="45deg 120deg 105%" aria-hidden="true"></model-viewer>
+                <model-viewer class="berry b2" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.2" interaction-prompt="none" camera-orbit="-120deg 45deg 105%" aria-hidden="true"></model-viewer>
+                <model-viewer class="berry b3" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.2" interaction-prompt="none" camera-orbit="200deg 90deg 105%" aria-hidden="true"></model-viewer>
+                <model-viewer class="berry b4" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.2" interaction-prompt="none" camera-orbit="10deg 20deg 105%" aria-hidden="true"></model-viewer>
+                <model-viewer class="berry b5" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.2" interaction-prompt="none" camera-orbit="-45deg 160deg 105%" aria-hidden="true"></model-viewer>
+                <model-viewer class="berry b6" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.2" interaction-prompt="none" camera-orbit="80deg 75deg 105%" aria-hidden="true"></model-viewer>
+            </div>
+
+            <div class="hero-right">
+                <div class="product-carousel">
+                    <div class="carousel-cards">
+                        <button type="button" class="card active" data-flavor="classic" aria-pressed="true">
+                            <img src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/Green%20Soda.png" alt="Lata Diet Clássico" data-retry>
+                            <span class="card-info">
+                                <span>Diet Clássico</span>
+                                <span>R$ 4,99</span>
+                            </span>
+                        </button>
+                        <button type="button" class="card" data-flavor="blue" aria-pressed="false">
+                            <img src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/Blue%20Soda.png" alt="Lata Zero Limão" style="filter: brightness(0.7);" data-retry>
+                            <span class="card-info">
+                                <span>Zero Limão</span>
+                                <span>R$ 4,99</span>
+                            </span>
+                        </button>
+                    </div>
+                    <div class="carousel-nav">
+                        <button type="button" class="nav-arrow" aria-label="Sabor anterior">←</button>
+                        <button type="button" class="nav-arrow" aria-label="Próximo sabor">→</button>
+                    </div>
+                </div>
+                <h2 class="side-title">
+                    <span class="outline">Sabor</span><br>
+                    Leve
+                </h2>
+            </div>
+        </div>
+    </main>
+
+    <svg style="position: absolute; width: 0; height: 0; opacity: 0; pointer-events: none;" aria-hidden="true">
+        <filter id="frosted">
+            <feTurbulence type="fractalNoise" baseFrequency="0.0125" numOctaves="3" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="80" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+    <div style="display: none;" aria-hidden="true">
+        <!-- Pré-carrega os modelos das frutas para a troca ser instantânea -->
+        <model-viewer src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/blueberry.glb"></model-viewer>
+        <model-viewer src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb"></model-viewer>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/home.js"></script>
+</body>
+</html>
