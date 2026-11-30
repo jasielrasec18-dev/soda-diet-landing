@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliações | Diet Soda</title>
+    <meta name="description" content="Veja o que as pessoas estão dizendo sobre o Diet Clássico e o Zero Limão.">
+    <meta name="theme-color" content="#044e3b">
+    <meta property="og:title" content="Avaliações | Diet Soda">
+    <meta property="og:description" content="Veja o que as pessoas estão dizendo sobre o Diet Clássico e o Zero Limão.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23044e3b'/%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23fbcfe8' stroke-width='2'/%3E%3Cpath d='M12 8v8M8 12h8' stroke='%23fbcfe8' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;700&family=Galada&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/fetch-fix.js"></script>
+    <script src="assets/js/config.js"></script>
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body class="inner">
+    <div id="bubbles-container" aria-hidden="true"></div>
+
+    <header class="header">
+        <a href="index.html" class="logo" aria-label="Soda — página inicial">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span>Soda</span>
+        </a>
+        <nav class="nav glass" id="main-nav" aria-label="Navegação principal">
+            <a href="index.html" class="nav-item">Início</a>
+            <a href="ingredientes.html" class="nav-item">Ingredientes</a>
+            <a href="sabor.html" class="nav-item">Sabor</a>
+            <a href="eco.html" class="nav-item">Eco</a>
+            <a href="avaliacoes.html" class="nav-item active" aria-current="page">Avaliações</a>
+            <a href="contato.html" class="nav-item nav-contact">Fale conosco</a>
+        </nav>
+        <a href="contato.html" class="contact-btn">Fale conosco</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+    <div class="deco-layer" aria-hidden="true">
+        <model-viewer class="deco" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/cherry.glb" environment-image="neutral" exposure="1.1" interaction-prompt="none" camera-orbit="45deg 120deg 105%" data-depth="50" style="width:120px;height:120px;top:20%;left:45%;" aria-hidden="true"></model-viewer>
+        <model-viewer class="deco" src="https://api.getlayers.ai/storage/v1/object/public/public/assets/soda-14ff8a788d/blueberry.glb" environment-image="neutral" exposure="1.1" interaction-prompt="none" camera-orbit="80deg 75deg 105%" data-depth="-35" style="width:100px;height:100px;top:75%;left:90%;opacity:.6;" aria-hidden="true"></model-viewer>
+    </div>
+
+    <main class="page">
+        <section class="page-hero">
+            <div class="page-hero-text">
+                <span class="page-label">Quem provou, aprovou</span>
+                <h1 class="page-title"><span class="outline">Boas</span><br>Avaliações</h1>
+                <p class="page-lead">Opiniões sobre o sabor, o gás e a lata. Filtre por sabor e descubra qual
+                    combina mais com você.</p>
+            </div>
+            <div class="glass-card reveal">
+                <div class="rating-summary">
+                    <div>
+                        <div class="rating-big">4,7</div>
+                        <div class="stars" aria-label="Média 4,7 de 5">★★★★★</div>
+                        <p class="stat-label">6 avaliações</p>
+                    </div>
+                    <div style="flex:1;min-width:200px">
+                        <div class="meter">
+                            <div class="meter-head"><span>5 estrelas</span><span>67%</span></div>
+                            <div class="meter-bar"><i style="--v:67%"></i></div>
+                        </div>
+                        <div class="meter">
+                            <div class="meter-head"><span>4 estrelas</span><span>33%</span></div>
+                            <div class="meter-bar"><i style="--v:33%"></i></div>
+                        </div>
+                        <div class="meter">
+                            <div class="meter-head"><span>3 estrelas</span><span>0%</span></div>
+                            <div class="meter-bar"><i style="--v:0%"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-head">
+                <h2 class="section-title reveal">O que dizem</h2>
+                <div class="filters" role="group" aria-label="Filtrar avaliações por sabor">
+                    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Todas</button>
+                    <button type="button" class="filter-btn" data-filter="classic" aria-pressed="false">Diet Clássico</button>
+                    <button type="button" class="filter-btn" data-filter="lime" aria-pressed="false">Zero Limão</button>
+                </div>
+            </div>
+            <div class="grid grid-3" id="reviews">
+                <article class="glass-card review reveal" data-flavor="classic">
+                    <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                    <p class="review-text">“Finalmente um diet que não tem gosto de diet. A cereja é suave e o gás dura até o fim da lata.”</p>
+                    <div class="review-author">
+                        <span class="avatar" aria-hidden="true">M</span>
+                        <div>Mariana S.<small>São Paulo, SP · Diet Clássico</small></div>
+                    </div>
+                </article>
+                <article class="glass-card review reveal" data-flavor="lime">
+                    <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                    <p class="review-text">“O Zero Limão virou meu companheiro de treino. Refrescante demais e sem aquele doce enjoativo.”</p>
+                    <div class="review-author">
+                        <span class="avatar" aria-hidden="true">R</span>
+                        <div>Rafael T.<small>Recife, PE · Zero Limão</small></div>
+                    </div>
+                </article>
+                <article class="glass-card review reveal" data-flavor="classic">
+                    <div class="stars" aria-label="4 de 5 estrelas">★★★★☆</div>
+                    <p class="review-text">“Gostei muito do sabor e da lata, é linda. Só queria encontrar em mais mercados perto de casa.”</p>
+                    <div class="review-author">
+                        <span class="avatar" aria-hidden="true">C</span>
+                        <div>Camila R.<small>Belo Horizonte, MG · Diet Clássico</small></div>
+                    </div>
+                </article>
+                <article class="glass-card review reveal" data-flavor="lime">
+                    <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                    <p class="review-text">“Uso como base para mocktails no bar. Os clientes sempre perguntam qual é o refrigerante.”</p>
+                    <div class="review-author">
+                        <span class="avatar" aria-hidden="true">D</span>
+                        <div>Diego M.<small>Florianópolis, SC · Zero Limão</small></div>
+                    </div>
+                </article>
+                <article class="glass-card review reveal" data-flavor="classic">
+                    <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                    <p class="review-text">“Cortei o açúcar há um ano e sentia falta de um refrigerante gostoso. Esse resolveu.”</p>
+                    <div class="review-author">
+                        <span class="avatar" aria-hidden="true">A</span>
+                        <div>Ana P.<small>Petrolina, PE · Diet Clássico</small></div>
+                    </div>
+                </article>
+                <article class="glass-card review reveal" data-flavor="lime">
+                    <div class="stars" aria-label="4 de 5 estrelas">★★★★☆</div>
+                    <p class="review-text">“Bem cítrico, do jeito que eu gosto. Gelado com uma rodela de limão fica perfeito.”</p>
+                    <div class="review-author">
+                        <span class="avatar" aria-hidden="true">L</span>
+                        <div>Lucas F.<small>Curitiba, PR · Zero Limão</small></div>
+                    </div>
+                </article>
+            </div>
+            <p class="demo-note">Avaliações ilustrativas — Soda é uma marca fictícia criada para este projeto.</p>
+        </section>
+
+        <section class="glass-card cta-band reveal">
+            <div>
+                <h2 class="section-title">Já provou?</h2>
+                <p class="section-text" style="margin-top:1rem">Conta pra gente o que achou. Sua opinião ajuda a criar os próximos sabores.</p>
+            </div>
+            <a href="contato.html" class="primary-btn">Enviar opinião<span class="plus-icon">+</span></a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <span>© <span data-year>2026</span> Soda. Projeto conceitual — marca fictícia.</span>
+        <nav class="footer-links" aria-label="Rodapé">
+            <a href="index.html">Início</a>
+            <a href="ingredientes.html">Ingredientes</a>
+            <a href="sabor.html">Sabor</a>
+            <a href="eco.html">Eco</a>
+            <a href="avaliacoes.html">Avaliações</a>
+            <a href="contato.html">Fale conosco</a>
+        </nav>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Filtro de avaliações por sabor
+        (function () {
+            const buttons = document.querySelectorAll('.filter-btn');
+            const reviews = document.querySelectorAll('.review');
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    buttons.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
+                    btn.classList.add('active');
+                    btn.setAttribute('aria-pressed', 'true');
+                    const f = btn.dataset.filter;
+                    reviews.forEach(r => {
+                        r.classList.toggle('is-hidden', f !== 'all' && r.dataset.flavor !== f);
+                    });
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
